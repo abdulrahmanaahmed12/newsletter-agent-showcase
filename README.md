@@ -12,7 +12,8 @@ Anyone can set up their own newsletter from the site: countries, fields, languag
 
 ## Features
 
-- Over 50 ready sources in Arabic and English, plus your own feeds
+- Over 50 ready sources in Arabic and English, including official video channels, plus your own feeds
+- Translated headlines, clearly labelled, when Arabic sources are few
 - Stories are sorted by topic and country, with a free model filtering out foreign news
 - A one-tap wider search when only a few stories match
 - Strict date range based on the publisher's date; unclear dates are set aside for you to check
