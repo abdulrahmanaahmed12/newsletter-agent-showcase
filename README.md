@@ -12,7 +12,9 @@ Anyone can set up their own newsletter from the site: countries, fields, languag
 
 ## Features
 
-- About 50 ready sources in Arabic and English, plus your own feeds
+- Over 50 ready sources in Arabic and English, plus your own feeds
+- Stories are sorted by topic and country, with a free model filtering out foreign news
+- A one-tap wider search when only a few stories match
 - Strict date range based on the publisher's date; unclear dates are set aside for you to check
 - Sources are refreshed automatically, with what is new and each source's status
 - Filters for each run, search across issues, pinning and ordering
