@@ -13,7 +13,7 @@ Anyone can set up their own newsletter from the site: countries, fields, languag
 ## Features
 
 - Over 50 ready sources in Arabic and English, including official video channels, plus your own feeds
-- Translated headlines, clearly labelled, when Arabic sources are few
+- English headlines shown in Arabic in an Arabic newsletter, clearly labelled
 - Stories are sorted by topic and country, with a free model filtering out foreign news
 - A one-tap wider search when only a few stories match
 - Ready issues in one tap: Bahrain news, Gulf economy, Gulf tech
