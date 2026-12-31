@@ -16,6 +16,11 @@ Anyone can set up their own newsletter from the site: countries, fields, languag
 - Translated headlines, clearly labelled, when Arabic sources are few
 - Stories are sorted by topic and country, with a free model filtering out foreign news
 - A one-tap wider search when only a few stories match
+- Ready issues in one tap: Bahrain news, Gulf economy, Gulf tech
+- First stories appear while the rest are still being checked
+- The same story in Arabic and English is shown once, with both links
+- Share an issue as a single link, with nothing stored on a server
+- Saved issues open without a connection
 - Strict date range based on the publisher's date; unclear dates are set aside for you to check
 - Sources are refreshed automatically, with what is new and each source's status
 - Filters for each run, search across issues, pinning and ordering
