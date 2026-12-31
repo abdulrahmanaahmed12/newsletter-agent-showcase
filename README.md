@@ -18,6 +18,7 @@ Anyone can set up their own newsletter from the site: countries, fields, languag
 - A one-tap wider search when only a few stories match
 - Ready issues in one tap: Bahrain news, Gulf economy, Gulf tech
 - Follow a name or a word, and its stories come first
+- Optional phone alert when a followed name is in the news
 - Listen to the headlines with your device's voice
 - First stories appear while the rest are still being checked
 - The same story in Arabic and English is shown once, with both links
