@@ -17,6 +17,8 @@ Anyone can set up their own newsletter from the site: countries, fields, languag
 - Stories are sorted by topic and country, with a free model filtering out foreign news
 - A one-tap wider search when only a few stories match
 - Ready issues in one tap: Bahrain news, Gulf economy, Gulf tech
+- Follow a name or a word, and its stories come first
+- Listen to the headlines with your device's voice
 - First stories appear while the rest are still being checked
 - The same story in Arabic and English is shown once, with both links
 - Share an issue as a single link, with nothing stored on a server
@@ -25,7 +27,7 @@ Anyone can set up their own newsletter from the site: countries, fields, languag
 - Sources are refreshed automatically, with what is new and each source's status
 - Filters for each run, search across issues, pinning and ordering
 - Good or Not for me on each story; the tool learns your choices
-- Analytics by source and country
+- Charts by source, date and why stories were left out
 - Export to Word, Excel, email page, copy or WhatsApp
 - Optional Google sign-in to open your newsletter on any device
 - Optional short summaries with your own free key
