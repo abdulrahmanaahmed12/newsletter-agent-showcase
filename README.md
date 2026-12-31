@@ -12,7 +12,11 @@ Anyone can set up their own newsletter from the site: countries, fields, languag
 
 ## Features
 
-- Over 50 ready sources in Arabic and English, including official video channels, plus your own feeds
+- Over 50 ready sources in Arabic and English, each labelled with its kind, plus your own feeds
+- Every source can be switched off, or reported with a reason
+- Ready templates you can edit and save as your own: layout, colour, font, size, opening and closing lines
+- One tap for all six Gulf countries, and leave out sport, greetings, obituaries, opinion or video
+- Remove any story before sending, send by mail, or add a weekly reminder to your calendar
 - English headlines shown in Arabic in an Arabic newsletter, clearly labelled
 - Stories are sorted by topic and country, with a free model filtering out foreign news
 - A one-tap wider search when only a few stories match
@@ -58,6 +62,10 @@ flowchart TD
 </tr>
 <tr>
 <td width="50%" align="center"><img src="images/news5.jpg" alt="Dark theme"><br><sub>Dark</sub></td>
+<td width="50%" align="center"><img src="images/news6.jpg" alt="Templates"><br><sub>Templates</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="images/news7.jpg" alt="Sources"><br><sub>Sources</sub></td>
 <td></td>
 </tr>
 </table>
