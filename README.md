@@ -13,6 +13,7 @@ Anyone can set up their own newsletter from the site: countries, fields, languag
 ## Features
 
 - Over 50 ready sources in Arabic and English, each labelled with its kind, plus your own feeds. Some give a headline and link only. "Tested" means the feed responds and its dates can be read
+- Fields sit in seven sections that open into finer choices, such as football, volleyball or tennis under Sport
 - Every source can be switched off, or reported with a reason
 - Ready templates you can edit and save as your own: layout, colour, font, size, opening and closing lines
 - One tap for all six Gulf countries, and leave out sport, greetings, obituaries, opinion or video
@@ -66,7 +67,7 @@ flowchart TD
 </tr>
 <tr>
 <td width="50%" align="center"><img src="images/news7.jpg" alt="Sources"><br><sub>Sources</sub></td>
-<td></td>
+<td width="50%" align="center"><img src="images/news8.jpg" alt="Sections and finer choices"><br><sub>Sections</sub></td>
 </tr>
 </table>
 
